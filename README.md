@@ -34,7 +34,7 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 
 ---
 
-h3 align="left">Languages and Tools:</h3>
+## Languages and Tools 
 <p align="left"> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
 ### SEO Knowledge
@@ -68,14 +68,6 @@ h3 align="left">Languages and Tools:</h3>
 - Graduation Year: 2026
 
 ---
-
-## 📊 GitHub Statistics
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohinibhistannavar&label=Profile%20views&color=0e75b6&style=flat" alt="rohinibhistannavar" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohinibhistannavar" alt="rohinibhistannavar" /></a> </p>
-
-
 ---
 
 ## 🤝 Let's Connect
