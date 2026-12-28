@@ -13,10 +13,9 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 
 - Software Development
 - Web Technologies
-- Database Management
-- Search Engine Optimization (SEO)
-- Problem Solving
-- Website Optimization
+- Data Analyst
+- Data Science
+- python developer
 
 ---
 
