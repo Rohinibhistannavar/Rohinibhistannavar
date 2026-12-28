@@ -34,19 +34,8 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 
 ---
 
-## 🛠️ Tech Stack & Skills
-
-### Programming & Web Technologies
-
-\<img src="[https://skillicons.dev/icons?i=python,html,css,js](https://skillicons.dev/icons?i=python,html,css,js)" />
-
-### Database Technologies
-
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-
-### Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
 ### SEO Knowledge
 
@@ -82,35 +71,19 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohinibhistannavar&label=Profile%20views&color=0e75b6&style=flat" alt="rohinibhistannavar" /> </p>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=rohinibhistannavar&show_icons=true&theme=radical&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=rohinibhistannavar\&show_icons=true\&theme=radical\&hide_border=true\&count_private=true)" />
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohinibhistannavar" alt="rohinibhistannavar" /></a> </p>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohinibhistannavar&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rohinibhistannavar\&layout=compact\&theme=radical\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=rohinibhistannavar&theme=radical&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=rohinibhistannavar\&theme=radical\&hide_border=true)" />
-
-\</div>
 
 ---
 
 ## 🤝 Let's Connect
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/rohini rb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohini rb" height="30" width="40" /></a>
+</p>
 
-\<div align="center">
-
-I'm always interested in learning, collaborating, and exploring new opportunities in software development and technology.
-
-\<br/>\<br/>
-
-\<a href="[https://www.linkedin.com/in/rohini-rb-b19a00382/](https://www.linkedin.com/in/rohini-rb-b19a00382/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect_Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect_Professionally-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<a href="mailto\:rohinibhistannavar\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Get_In_Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=rohinibhistannavar&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=rohinibhistannavar\&style=for-the-badge\&color=blue)" alt="Profile Views" />
 
 ### ⭐ Thanks for visiting my GitHub profile!
 
