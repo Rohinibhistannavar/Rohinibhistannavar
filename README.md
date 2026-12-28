@@ -21,7 +21,7 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 
 ## 💼 Professional Experience
 
-### Associate Developer | PineXToken Labs
+### Associate Software | PineXToken Labs
 
 **Current Position**
 
