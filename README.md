@@ -1,19 +1,4 @@
 # 👋 Hi, I'm Rohini Bhistannavar
-
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=27&pause=1000&color=00D8FF&center=true&vCenter=true&width=850&lines=Associate+Developer;Software+Development+Enthusiast;Learning+Search+Engine+Optimization;Exploring+Modern+Web+Technologies](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=27\&pause=1000\&color=00D8FF\&center=true\&vCenter=true\&width=850\&lines=Associate+Developer;Software+Development+Enthusiast;Learning+Search+Engine+Optimization;Exploring+Modern+Web+Technologies)" alt="Typing SVG" />
-
-\<br/>
-
-\<img src="[https://img.shields.io/badge/Role-Associate_Developer-00D8FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Role-Associate_Developer-00D8FF?style=for-the-badge\&logo=github\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Location-Bangalore,\_India-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Bangalore,_India-FF6B6B?style=for-the-badge\&logo=googlemaps\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Focus-Software_Development-8A2BE2?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Focus-Software_Development-8A2BE2?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-
-\<br/>\<br/>
-
-\<a href="[https://www.linkedin.com/in/rohini-rb-b19a00382/](https://www.linkedin.com/in/rohini-rb-b19a00382/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/rohinibhistannavar](https://github.com/rohinibhistannavar)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="mailto\:rohinibhistannavar\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\</div>
-
 ---
 
 ## 🚀 About Me
