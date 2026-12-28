@@ -3,7 +3,7 @@
 
 ## 🚀 About Me
 
-I'm a **BCA Graduate (2026)** currently working as an **Associate Developer at PineXToken Labs**.
+I'm a **BCA Graduate (2026)** currently working as an **Associate Software Engineer at PineXToken Labs**.
 
 I am interested in software development, web technologies, databases, and Search Engine Optimization (SEO).
 
